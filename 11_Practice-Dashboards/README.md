@@ -30,7 +30,7 @@ This folder contains two practice dashboards built using beginner-friendly sampl
 
 ### Tableau — Superstore USA Analytics Report
 
-**Live Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/piyushdave/viz/FinalTableauAssignment_17639942441920/Dashboard)
+**Live Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/harshkumar688/viz/FinalTableauAssignment_17639942441920/Dashboard)
 
 ![Tableau Superstore Dashboard](Screenshots/Tableau%20Sample%20Superstore.png)
 
@@ -135,15 +135,15 @@ This folder contains two practice dashboards built using beginner-friendly sampl
 
 | Platform | Link |
 |----------|------|
-| Tableau Public | [Superstore Analytics Dashboard](https://public.tableau.com/app/profile/piyushdave/viz/FinalTableauAssignment_17639942441920/Dashboard) |
+| Tableau Public | [Superstore Analytics Dashboard](https://public.tableau.com/app/profile/harshkumar688/viz/FinalTableauAssignment_17639942441920/Dashboard) |
 
 ---
 
 ## Author
 
-**Piyush Dave**  
+**Harsh Kumar**  
 Data Analyst | SQL · Power BI · Tableau · Excel · Python
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/piyush-dave-0980a03a8)
-[![Tableau](https://img.shields.io/badge/Tableau-Public-orange?logo=tableau)](https://public.tableau.com/app/profile/piyushdave/vizzes)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/PiyushDave30)
+[![Tableau](https://img.shields.io/badge/Tableau-Public-orange?logo=tableau)](https://public.tableau.com/app/profile/harshkumar688/vizzes)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/harshkumar68830)

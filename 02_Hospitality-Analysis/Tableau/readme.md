@@ -15,7 +15,7 @@ This folder contains the Tableau dashboard for the Hospitality Analysis project.
 
 ## Live Dashboard
 
-**[Click here to view the live Tableau Dashboard](https://public.tableau.com/app/profile/piyushdave/viz/Hospitality_Analytics_Dashboard_Tableau/Dashboard1)**
+**[Click here to view the live Tableau Dashboard](https://public.tableau.com/app/profile/harshkumar688/viz/Hospitality_Analytics_Dashboard_Tableau/Dashboard1)**
 
 ---
 

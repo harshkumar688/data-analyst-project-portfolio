@@ -15,7 +15,7 @@ This folder contains the Tableau dashboard link and screenshot for the HR Attrit
 
 ## Live Dashboard
 
-**[Click here to view the live Tableau Dashboard](https://public.tableau.com/app/profile/piyushdave/viz/HR_Analytics_Tableau_17765068172250/Dashboard)**
+**[Click here to view the live Tableau Dashboard](https://public.tableau.com/app/profile/harshkumar688/viz/HR_Analytics_Tableau_17765068172250/Dashboard)**
 
 ---
 

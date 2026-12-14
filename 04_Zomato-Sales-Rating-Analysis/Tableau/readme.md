@@ -17,7 +17,7 @@ This folder contains the 3-page Tableau dashboard for the Zomato project.
 
 ## Live Dashboard
 
-**[Click here to view the live 3-Page Tableau Dashboard](https://public.tableau.com/app/profile/piyushdave/viz/ZomatoGlobalAnalysis/ExecutiveOverview)**
+**[Click here to view the live 3-Page Tableau Dashboard](https://public.tableau.com/app/profile/harshkumar688/viz/ZomatoGlobalAnalysis/ExecutiveOverview)**
 
 ---
 

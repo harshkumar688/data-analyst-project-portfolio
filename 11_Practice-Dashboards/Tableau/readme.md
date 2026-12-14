@@ -16,7 +16,7 @@ This folder contains the Tableau Superstore dashboard.
 
 ## Live Dashboard
 
-**[Click here to view the live Tableau Dashboard](https://public.tableau.com/app/profile/piyushdave/viz/FinalTableauAssignment_17639942441920/Dashboard)**
+**[Click here to view the live Tableau Dashboard](https://public.tableau.com/app/profile/harshkumar688/viz/FinalTableauAssignment_17639942441920/Dashboard)**
 
 ---
 

@@ -150,21 +150,21 @@ The goal was to answer key business questions:
 
 | Platform | Link |
 |---|---|
-|  Tableau Public | [Live Dashboard](https://public.tableau.com/app/profile/piyushdave/viz/Hospitality_Analytics_Dashboard_Tableau/Dashboard1) |
+|  Tableau Public | [Live Dashboard](https://public.tableau.com/app/profile/harshkumar688/viz/Hospitality_Analytics_Dashboard_Tableau/Dashboard1) |
 |  Excel (Google Drive) | [View Screenshot](https://drive.google.com/file/d/1GF4UckLsWO1jajwbDdU522knQKw4mdKu/view?usp=drive_link) |
 |  Power BI Service | Available on request (license-restricted) |
-|  Portfolio | [GitHub Portfolio](https://github.com/PiyushDave30/data-analyst-project-portfolio) |
+|  Portfolio | [GitHub Portfolio](https://github.com/harshkumar68830/data-analyst-project-portfolio) |
 
 ---
 
 ## Author
 
-**Piyush Dave**  
+**Harsh Kumar**  
 Data Analyst | SQL · Power BI · Tableau · Excel · Python
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/piyush-dave-0980a03a8)
-[![Tableau](https://img.shields.io/badge/Tableau-Public-orange?logo=tableau)](https://public.tableau.com/app/profile/piyushdave/vizzes)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/PiyushDave30)
+[![Tableau](https://img.shields.io/badge/Tableau-Public-orange?logo=tableau)](https://public.tableau.com/app/profile/harshkumar688/vizzes)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/harshkumar68830)
 
 ---
 
